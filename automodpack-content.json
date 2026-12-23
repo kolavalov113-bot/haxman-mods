@@ -1,0 +1,343 @@
+{
+  "modpackName": "",
+  "automodpackVersion": "4.0.7",
+  "loader": "fabric",
+  "loaderVersion": "0.20.1",
+  "mcVersion": "1.21.11",
+  "list": [
+    {
+      "file": "/mods/clientsidenoteblocks-2.12 (1).jar",
+      "size": "1632516",
+      "type": "mod",
+      "editable": false,
+      "forceCopy": false,
+      "sha1": "72064f749c0aab6baef2f97d49e16fc51dc2224f",
+      "murmur": "1941498789"
+    },
+    {
+      "file": "/mods/ToughAsNails-fabric-1.21.11-21.11.0.4 (1).jar",
+      "size": "732426",
+      "type": "mod",
+      "editable": false,
+      "forceCopy": false,
+      "sha1": "9ca9c6ae2612031e1ac40bfa12b507cd2ee40c83",
+      "murmur": "712999683"
+    },
+    {
+      "file": "/mods/fabric-language-kotlin-1.13.11+kotlin.2.3.21.jar",
+      "size": "7813444",
+      "type": "mod",
+      "editable": false,
+      "forceCopy": false,
+      "sha1": "b6190b247c557c493dc4204121744f289a1d1837",
+      "murmur": "3596689969"
+    },
+    {
+      "file": "/mods/raknetify-fabric-0.1.0+alpha.5.196-all.jar",
+      "size": "718436",
+      "type": "mod",
+      "editable": false,
+      "forceCopy": false,
+      "sha1": "478a2cfc10beb9141f681a404e0a61449406a723",
+      "murmur": "443976288"
+    },
+    {
+      "file": "/mods/better-ping-display-fabric-1.21.11-1.2.0.jar",
+      "size": "21805",
+      "type": "mod",
+      "editable": false,
+      "forceCopy": false,
+      "sha1": "a9e1bf32dca0acae623be619758392db0771f039",
+      "murmur": "803623596"
+    },
+    {
+      "file": "/mods/ForgeConfigAPIPort-v21.11.1-mc1.21.11-Fabric.jar",
+      "size": "598009",
+      "type": "mod",
+      "editable": false,
+      "forceCopy": false,
+      "sha1": "61aa1b5fafd75afc44552d0213cac39bc938bc2d",
+      "murmur": "2090270562"
+    },
+    {
+      "file": "/mods/basicweapons-fabric-2.3.8+1.21.11 (1).jar",
+      "size": "316336",
+      "type": "mod",
+      "editable": false,
+      "forceCopy": false,
+      "sha1": "daede1c1eb6c5ffd89cb5ad3721eecac50101682",
+      "murmur": "1145815090"
+    },
+    {
+      "file": "/mods/framework-fabric-1.21.11-0.13.11.jar",
+      "size": "1715042",
+      "type": "mod",
+      "editable": false,
+      "forceCopy": false,
+      "sha1": "5daa599fb6510ffb3d4d4b5e2569413dcff68ceb",
+      "murmur": "1718247597"
+    },
+    {
+      "file": "/mods/weaponsexpanded_1.21.11_1.9.0_fabric (1).jar",
+      "size": "409006",
+      "type": "mod",
+      "editable": false,
+      "forceCopy": false,
+      "sha1": "89cef42dabf3a9d5e1b475ba38833f2139355fbc",
+      "murmur": "669158692"
+    },
+    {
+      "file": "/mods/Nirvana Lib-fabric-1.21.11-2.2.0 (1).jar",
+      "size": "1307004",
+      "type": "mod",
+      "editable": false,
+      "forceCopy": false,
+      "sha1": "587881b62eb1934a2bf905957616ae06e4317fab",
+      "murmur": "2027108362"
+    },
+    {
+      "file": "/mods/fabric-api-0.141.7+1.21.11.jar",
+      "size": "2426111",
+      "type": "mod",
+      "editable": false,
+      "forceCopy": false,
+      "sha1": "e5805026aba354802b6117cc69ec483650909a73",
+      "murmur": "3970379905"
+    },
+    {
+      "file": "/mods/more_armor_trims-1.5.4-1.21.11 (1).jar",
+      "size": "221599",
+      "type": "mod",
+      "editable": false,
+      "forceCopy": false,
+      "sha1": "3b4fb584f27b9358f273b3d57ea6943876597f41",
+      "murmur": "3395470592"
+    },
+    {
+      "file": "/mods/bettercombat-fabric-3.1.0+1.21.11.jar",
+      "size": "930780",
+      "type": "mod",
+      "editable": false,
+      "forceCopy": false,
+      "sha1": "ffbeb7430bf44edfd1f8075efc1499c28a22454c",
+      "murmur": "3761244078"
+    },
+    {
+      "file": "/mods/fzzy_config-0.7.6+1.21.11.jar",
+      "size": "2370785",
+      "type": "mod",
+      "editable": false,
+      "forceCopy": false,
+      "sha1": "9b064c8bd1d6414549f6a1adcadf678ffa0c96c8",
+      "murmur": "2733678718"
+    },
+    {
+      "file": "/mods/armoroftheages-fabric-1.21.11-1.6.0.jar",
+      "size": "552485",
+      "type": "mod",
+      "editable": false,
+      "forceCopy": false,
+      "sha1": "c16d5f6c0995ec18a5a6683f8c21b30130c22b3b",
+      "murmur": "3708779939"
+    },
+    {
+      "file": "/mods/dynamic-light-0.8 (1).jar",
+      "size": "15087",
+      "type": "mod",
+      "editable": false,
+      "forceCopy": false,
+      "sha1": "30e28925a41625c86d6a0e575938079b402c16ce",
+      "murmur": "3478604758"
+    },
+    {
+      "file": "/mods/Terralith_1.21.11_v2.6.1_Fabric.jar",
+      "size": "2976537",
+      "type": "mod",
+      "editable": false,
+      "forceCopy": false,
+      "sha1": "982e7e763d91765e86e4bf6cb1407ebd2eac0c00",
+      "murmur": "87541502"
+    },
+    {
+      "file": "/mods/voicechat-fabric-1.21.11-2.6.28 (1).jar",
+      "size": "5609608",
+      "type": "mod",
+      "editable": false,
+      "forceCopy": false,
+      "sha1": "a28de3660683d3c77fbdf50ebe0f4098eff327cc",
+      "murmur": "884498105"
+    },
+    {
+      "file": "/mods/common-networking-fabric-1.0.22-1.21.11 (1).jar",
+      "size": "26571",
+      "type": "mod",
+      "editable": false,
+      "forceCopy": false,
+      "sha1": "91f7628bc4251ebb693e10c321b4ee9b7e2ae99c",
+      "murmur": "3389014142"
+    },
+    {
+      "file": "/mods/GlitchCore-fabric-1.21.11-21.11.0.4.jar",
+      "size": "342702",
+      "type": "mod",
+      "editable": false,
+      "forceCopy": false,
+      "sha1": "5c3d6333ff8c50d4b5c16c9185e020d8afcb4988",
+      "murmur": "443611729"
+    },
+    {
+      "file": "/mods/fantasy-armor-1.3.1-1.21.11-fabric (1).jar",
+      "size": "634495",
+      "type": "mod",
+      "editable": false,
+      "forceCopy": false,
+      "sha1": "a65ecbe78d2b74908cb62e9017bb190a93c77468",
+      "murmur": "358299265"
+    },
+    {
+      "file": "/mods/architectury-19.0.1-fabric.jar",
+      "size": "568474",
+      "type": "mod",
+      "editable": false,
+      "forceCopy": false,
+      "sha1": "2d40563f7e36f7a03f094031aeaacb175117928e",
+      "murmur": "411687740"
+    },
+    {
+      "file": "/mods/pointblank-fabric-1.21.11-2.0.1 (1).jar",
+      "size": "21868525",
+      "type": "mod",
+      "editable": false,
+      "forceCopy": false,
+      "sha1": "ebf0f1bd7196eeadc16b49cb97838090f38c7ea0",
+      "murmur": "2231516125"
+    },
+    {
+      "file": "/mods/xaerominimap-fabric-1.21.11-26.6.2 (1).jar",
+      "size": "2204205",
+      "type": "mod",
+      "editable": false,
+      "forceCopy": false,
+      "sha1": "cb549e981daaa7f741e474eb054cb50701a64a30",
+      "murmur": "3223845956"
+    },
+    {
+      "file": "/mods/fantasy-weapons-1.0-1.21.11-fabric (1) (1).jar",
+      "size": "271389",
+      "type": "mod",
+      "editable": false,
+      "forceCopy": false,
+      "sha1": "72c025e7f530e97f16c73813be91c19cf76a5a78",
+      "murmur": "3746141884"
+    },
+    {
+      "file": "/mods/travelersbackpack-fabric-1.21.11-10.11.12 (1).jar",
+      "size": "1620375",
+      "type": "mod",
+      "editable": false,
+      "forceCopy": false,
+      "sha1": "637b437ef39801b6a9b82a7f70a0e7c0d89c38ba",
+      "murmur": "256802900"
+    },
+    {
+      "file": "/mods/mcw-doors-1.1.5-mc1.21.11fabric.jar",
+      "size": "1383975",
+      "type": "mod",
+      "editable": false,
+      "forceCopy": false,
+      "sha1": "3e8eccf6a57a25f05e3e1fd97d1eb214ef0c45d3",
+      "murmur": "435200241"
+    },
+    {
+      "file": "/mods/refurbished_furniture-fabric-1.21.11-1.0.23.jar",
+      "size": "7129857",
+      "type": "mod",
+      "editable": false,
+      "forceCopy": false,
+      "sha1": "439ef47864a0f8c5b625ffa697cec911ff0fda09",
+      "murmur": "1636963023"
+    },
+    {
+      "file": "/mods/PlayerAnimationLibFabric-1.1.13+mc.1.21.11.jar",
+      "size": "394419",
+      "type": "mod",
+      "editable": false,
+      "forceCopy": false,
+      "sha1": "6a94e50836b6ab732ba3bdd13b5ca3474d1233e9",
+      "murmur": "3364307334"
+    },
+    {
+      "file": "/mods/krypton-0.2.10 (1).jar",
+      "size": "270195",
+      "type": "mod",
+      "editable": false,
+      "forceCopy": false,
+      "sha1": "94ddaeeae6ca7fecc79e54a0aa02a5438a775a99",
+      "murmur": "2945997157"
+    },
+    {
+      "file": "/mods/cropville-1.0.0.jar",
+      "size": "164637834",
+      "type": "mod",
+      "editable": false,
+      "forceCopy": false,
+      "sha1": "50855d87427fe815df665509718e715240e244d1",
+      "murmur": "356538352"
+    },
+    {
+      "file": "/mods/yet_another_config_lib_v3-3.8.2+1.21.11-fabric.jar",
+      "size": "1126948",
+      "type": "mod",
+      "editable": false,
+      "forceCopy": false,
+      "sha1": "f99cda70903f16dd6927a276150b2762b4d5ab66",
+      "murmur": "2325309501"
+    },
+    {
+      "file": "/mods/geckolib-fabric-1.21.11-5.4.7.jar",
+      "size": "821946",
+      "type": "mod",
+      "editable": false,
+      "forceCopy": false,
+      "sha1": "ada088092dc8bfb6418144acda06d7ba3393e656",
+      "murmur": "2092293638"
+    },
+    {
+      "file": "/mods/cloth-config-21.11.169-fabric.jar",
+      "size": "1149266",
+      "type": "mod",
+      "editable": false,
+      "forceCopy": false,
+      "sha1": "306a8264fc7c76881689f112134676177d7d7a57",
+      "murmur": "2364595511"
+    },
+    {
+      "file": "/mods/RoughlyEnoughItems-21.11.816-fabric (1).jar",
+      "size": "2480689",
+      "type": "mod",
+      "editable": false,
+      "forceCopy": false,
+      "sha1": "86aebb79a49a57f3a872783ebc8bb624fb26f933",
+      "murmur": "566277255"
+    },
+    {
+      "file": "/mods/lithostitched-1.7.2-fabric-21.11.jar",
+      "size": "813076",
+      "type": "mod",
+      "editable": false,
+      "forceCopy": false,
+      "sha1": "d35f576f35115e406466fa426ec661a82b12e760",
+      "murmur": "2891912712"
+    },
+    {
+      "file": "/mods/Gravestone-Fabric-1.21.11 (3).jar",
+      "size": "34472",
+      "type": "mod",
+      "editable": false,
+      "forceCopy": false,
+      "sha1": "1db9fec01e94b3dcb5d4bbbebcb0489b30529178",
+      "murmur": "895660356"
+    }
+  ],
+  "nonModpackFilesToDelete": []
+}
